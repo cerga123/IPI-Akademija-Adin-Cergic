@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bingo – Luxury Edition</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="bingo.css">
+
+    <!-- jsPDF + html2canvas -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+    <!-- Confetti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>BINGO • STUDENT EDITION</h1>
+    <p>Igraj i pobijedi ✨</p>
+</header>
+
+<main>
+
+    <!-- Bingo tabla -->
+    <section class="board-container">
+        <table id="bingoBoard"></table>
+    </section>
+
+    <div class="btn-group">
+        <button id="newBoardBtn" class="main-btn">Nova Tabla</button>
+        <button id="downloadPdfBtn" class="main-btn">Preuzmi PDF</button>
+        <button id="sendEmailBtn" class="main-btn">Pošalji Email</button>
+    </div>
+
+</main>
+
+<footer>
+    <p>Student Fun Zone – Bingo Game </p>
+</footer>
+
+<!-- EMAIL POPUP -->
+<div id="emailPopup" class="popup">
+    <div class="popup-content">
+        <h2>Pošalji Bingo tablu</h2>
+        <input type="email" id="emailInput" placeholder="Unesite email...">
+        <div class="popup-buttons">
+            <button id="confirmSendBtn" class="main-btn">Pošalji</button>
+            <button id="cancelPopupBtn" class="main-btn">Poništi</button>
+        </div>
+    </div>
+</div>
+
+<!-- WIN POPUP -->
+<div id="winPopup" class="win-popup">
+    <div class="win-box">
+        <h1>✨ B I N G O ✨</h1>
+        <p class="lux-msg">🎉 Pobijedili ste! 🎉</p>
+        <button id="closeWinBtn">Nastavi</button>
+    </div>
+</div>
+
+<!-- Zvuk pobjede -->
+<audio id="winSound" src="win.mp3" preload="auto"></audio>
+
+<script src="bingo.js"></script>
+</body>
+</html>

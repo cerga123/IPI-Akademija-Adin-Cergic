@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="utf-8">
+    <title>Kursevi IPI - Novi Dizajn</title>
+
+    <!-- Novi font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Inter", sans-serif;
+            background: #eef3ff;
+            color: #333;
+        }
+
+        /* HEADER – tamno plavi + ljubičaste nijanse */
+        header {
+            background: linear-gradient(135deg, #0a1a4f, #5b2cff);
+            padding: 20px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 4px 20px #0002;
+        }
+
+        header img {
+            height: 70px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+            padding: 0;
+            margin: 0;
+        }
+
+        /* GUI efekat stalno prisutan + hover jači */
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: 600;
+            padding: 10px 18px;
+            border-radius: 12px;
+            transition: 0.25s;
+            background: linear-gradient(135deg, #ffffff33, #ffffff22);
+            backdrop-filter: blur(6px);
+            box-shadow: 0 3px 10px #0003;
+        }
+
+        nav ul li a:hover {
+            background: white;
+            color: #4d2df0;
+            box-shadow: 0 4px 15px #0004;
+        }
+
+        /* SADRŽAJ */
+        article {
+            max-width: 1100px;
+            margin: auto;
+            background: white;
+            padding: 40px 50px;
+            margin-top: 30px;
+            border-radius: 15px;
+            box-shadow: 0 6px 20px #0001;
+        }
+
+        article img {
+            float: right;
+            width: 320px;
+            margin-left: 20px;
+            border-radius: 10px;
+            box-shadow: 0 6px 20px #0002;
+        }
+
+        h2 {
+            color: #4d2df0;
+            font-size: 28px;
+        }
+
+        a {
+            color: #4d2df0;
+            font-weight: 600;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #4d2df0;
+            color: white;
+            margin-top: 40px;
+            border-top-left-radius: 15px;
+            border-top-right-radius: 15px;
+            box-shadow: 0 -4px 12px #0003;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <a href="index.html"><img src="slike/logo-ipi.png" alt="Kursevi IPI"></a>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">O kursevima</a></li>
+            <li><a href="popis.html">Popis kurseva</a></li>
+            <li><a href="raspored.html">Raspored kurseva</a></li>
+            <li><a href="StudentFunZone.html">Student Fun Zone</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+    </nav>
+</header>
+
+<article>
+    <h2>O kursevima</h2>
+
+    <img src="slike/tecajevi1.png" alt="Kursevi IPI">
+
+    <p><a href="http://ipi-akademija.ba/" target="_blank">IPI akademija</a> više od pet godina održava stručne kurseve iz područja ICT-a.</p>
+
+    <p><strong>Kursevi IPI</strong> namijenjeni su svima zainteresiranima za stjecanje osnovnih znanja o upotrebi informacijsko-komunikacijskih tehnologija.</p>
+
+    <p>Kursevi su podijeljeni u nekoliko skupina:</p>
+    <ul>
+        <li>kursevi iz osnova upotrebe računara i <a href="http://hr.wikipedia.org/wiki/Internet" target="_blank">Interneta</a></li>
+        <li>kursevi o web-tehnologijama i izradi web-stranica</li>
+        <li>kursevi o informatičkoj sigurnosti</li>
+        <li>uvodni kursevi o <a href="http://www.linux.com" target="_blank">Linuxu</a></li>
+    </ul>
+
+    <p>Kursevi se održavaju u moderno opremljenim, klimatiziranim učionicama veličine 50m².</p>
+
+    <p>Na osnovne kurseve mogu se prijaviti svi zainteresirani polaznici…</p>
+
+    <p>Objavljen je <a href="raspored.html">raspored kurseva</a> za tekući mjesec.</p>
+
+    <p>Za sva pitanja: <a href="mailto:info@ipi-akademija.ba">info@ipi-akademija.ba</a></p>
+</article>
+
+<footer>
+    &copy; Internacionalna poslovno-informaciona akademija Tuzla
+</footer>
+
+</body>
+</html>

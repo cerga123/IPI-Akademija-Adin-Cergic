@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Programerski Kviz</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kviz.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h1 class="title">Programerski Kviz</h1>
+
+    <!-- KVIZ -->
+    <div id="quiz-box">
+        <div id="progress"><div id="progress-bar"></div></div>
+        <h2 id="question">Učitavam pitanje...</h2>
+        <div id="answers"></div>
+        <div class="nav-buttons">
+            <button id="skip-btn">Preskoči</button>
+        </div>
+    </div>
+
+    <!-- REZULTATI -->
+    <div id="result-box" class="hidden">
+        <h2>Rezultat</h2>
+        <p id="score-text"></p>
+        <div class="result-buttons">
+            <button id="restart-btn">Ponovo</button>
+            <button id="pdfBtn">Preuzmi kao PDF</button>
+            <button id="emailBtn">Pošalji mailom</button>
+        </div>
+    </div>
+</div>
+
+<!-- PDF sadržaj -->
+<div id="pdf-content" class="hidden">
+    <h2>Rezultat kviza</h2>
+    <p id="pdf-score-text"></p>
+</div>
+
+<!-- EMAIL MODAL -->
+<div id="emailModal" class="modal hidden">
+    <div class="modal-content">
+        <h3>Pošalji rezultat na email</h3>
+        <input type="email" id="emailInput" placeholder="Unesite svoj email..." required>
+        <div class="email-buttons">
+            <button id="emailSend">Pošalji</button>
+            <button id="emailCancel">Poništi</button>
+        </div>
+    </div>
+</div>
+
+<script src="kviz.js"></script>
+</body>
+</html>
